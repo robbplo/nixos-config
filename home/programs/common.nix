@@ -104,7 +104,6 @@
     jq.enable = true; # A lightweight and flexible command-line JSON processor
     zoxide.enable = true; # Cd to anywhere
 
-    ssh.enable = true;
     aria2.enable = true;
   };
 }

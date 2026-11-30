@@ -1,8 +1,5 @@
+{ config, ... }:
 {
-  programs.ssh = {
-    enable = true;
-    enableDefaultConfig = false;
-    settings."*" = { };
-    extraConfig = (builtins.readFile ./ssh.config);
-  };
+  home.file.".ssh/config".source =
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos-config/home/programs/ssh.config";
 }
