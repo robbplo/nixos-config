@@ -1,5 +1,6 @@
 {
   imports = [
+    ./aerospace
     ./fonts
     ./ideavim
     ./mcp
